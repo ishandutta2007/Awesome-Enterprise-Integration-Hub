@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Integration Hub (Data Connection & HyperAuto)](https://palantir.com)**  
-
-  Enterprise integration hub automating ERP/SAP, JDBC, REST, and IoT ingestion with software-defined data integration (HyperAuto), ontology mapping, and bi-directional operational writebacks.
-
-
-
-- **[Workato](https://workato.com)**  
-
-  Enterprise Integration Platform-as-a-Service (iPaaS) uniting 1,200+ pre-built SaaS, ERP, and database connectors with event-driven recipes, RBAC governance, and API management.
-
-
-
-- **[MuleSoft Anypoint Platform (Salesforce)](https://mulesoft.com)**  
-
-  Enterprise API-led connectivity and integration platform bridging legacy mainframes, SAP, Salesforce, databases, and cloud services via reusable Anypoint Connectors and DataWeave transformations.
-
-
-
-- **[Boomi Enterprise Platform](https://boomi.com)**  
-
-  Cloud-native iPaaS and integration hub combining low-code visual pipelines, Master Data Hub synchronization, B2B/EDI trading partner management, and distributed hybrid runtime Atoms.
-
-
-
-- **[Fivetran](https://fivetran.com)**  
-
-  Zero-maintenance automated ELT data integration platform offering 500+ pre-built SaaS and database connectors with automated schema migrations, incremental syncs, and log-based CDC.
-
-
-
-- **[Airbyte Cloud](https://airbyte.com)**  
-
-  Managed cloud ELT platform built on the open-source Airbyte connector catalog featuring a visual Connector Builder, AI-assisted API mapping, and automated warehouse/lakehouse loading.
-
-
-
-- **[Tray.ai (formerly Tray.io)](https://tray.ai)**  
-
-  Composable AI and universal iPaaS automation platform empowering enterprise teams to build complex multi-step API integrations, AI agent workflows, and embedded customer connectors.
-
-
-
-- **[SnapLogic](https://snaplogic.com)**  
-
-  Generative integration and iPaaS platform featuring 700+ pre-built "Snaps" and SnapGPT AI pipelines for connecting enterprise applications, data warehouses, and APIs.
-
-
-
-- **[Informatica Intelligent Data Management Cloud (IDMC)](https://informatica.com)**  
-
-  Comprehensive enterprise cloud integration platform powered by CLAIRE AI uniting Cloud Application Integration (CAI), high-scale ETL/ELT, API management, and Master Data Management.
-
-
-
-- **[Celigo](https://celigo.com)**  
-
-  iPaaS platform renowned for pre-built ERP, e-commerce, and CRM integration templates (NetSuite, Shopify, Salesforce, SAP) with visual flow builders and automated error management.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Palantir Integration Hub (Data Connection & HyperAuto)](https://palantir.com)** | Enterprise integration hub automating ERP/SAP, JDBC, REST, and IoT ingestion with software-defined data integration (HyperAuto), ontology mapping, and bi-directional operational writebacks. | Custom enterprise contracts (multi-million/yr); usage-based compute-seconds for developer accounts | Developer/sandbox tier (`build.palantir.com`) for prototyping & low-volume API testing; 1-to-5-day hands-on AIP Boot Camp sprints | ~$491B market cap (~$4.5B+ annual revenue) |
+| **[MuleSoft Anypoint Platform (Salesforce)](https://mulesoft.com)** | Enterprise API-led connectivity and integration platform bridging legacy mainframes, SAP, Salesforce, databases, and cloud services via reusable Anypoint Connectors and DataWeave transformations. | $2,000/month ($24,000/year) for starter Mule Credits packages; $50,000/year min for Pre-Commit | 30-day free trial (sandbox/test access to integration & API management tools; no credit card required) | ~$124B parent market cap (~$45B–$46B Salesforce revenue) |
+| **[Informatica Intelligent Data Management Cloud (IDMC)](https://informatica.com)** | Comprehensive enterprise cloud integration platform powered by CLAIRE AI uniting Cloud Application Integration (CAI), high-scale ETL/ELT, API management, and Master Data Management. | ~$130,000+/year (cloud marketplace baseline IPU bundles) | 30-day free trial for core modules (CDI, Data Quality, API Management); Free Data Loader utility at $0 | ~$7.6B–$8B valuation (~$1.6B–$1.76B revenue; acquired by Salesforce) |
+| **[Fivetran](https://fivetran.com)** | Zero-maintenance automated ELT data integration platform offering 500+ pre-built SaaS and database connectors with automated schema migrations, incremental syncs, and log-based CDC. | ~$500 per million MAR (Standard plan) + $5/connection | Free-forever plan: up to 500,000 MAR/month, 3,500 Reverse ETL MAR/month, and 5,000 transformation model runs/month | ~$5.6B–$5.87B valuation (~$300M+ standalone ARR; ~$600M pro-forma post-dbt Labs merger) |
+| **[Boomi Enterprise Platform](https://boomi.com)** | Cloud-native iPaaS and integration hub combining low-code visual pipelines, Master Data Hub synchronization, B2B/EDI trading partner management, and distributed hybrid runtime Atoms. | $99/month (Pay-As-You-Go) + ~$0.05/Boomi Message | 30-day free trial with access to core integration, low-code mapping, and basic API management | $4B acquisition valuation (~$200M+ revenue) |
+| **[Workato](https://workato.com)** | Enterprise Integration Platform-as-a-Service (iPaaS) uniting 1,200+ pre-built SaaS, ERP, and database connectors with event-driven recipes, RBAC governance, and API management. | $75/month (Pro plan, up to 3 users) + credit tier | Free-forever plan: $0 with a one-time grant of ~50,000 credits to build and test recipes | $1.7B valuation (~$150M ARR) |
+| **[Airbyte Cloud](https://airbyte.com)** | Managed cloud ELT platform built on the open-source Airbyte connector catalog featuring a visual Connector Builder, AI-assisted API mapping, and automated warehouse/lakehouse loading. | $20/month (Standard plan, includes 5 credits / ~1 GB syncs) | 14-day free trial with 400 free credits (~100 GB of syncs, expires at 14 days or 400 credits) | $1.5B valuation (~$10M–$20M ARR) |
+| **[SnapLogic](https://snaplogic.com)** | Generative integration and iPaaS platform featuring 700+ pre-built "Snaps" and SnapGPT AI pipelines for connecting enterprise applications, data warehouses, and APIs. | $9,995/year (entry reference tier); ~$125,000+/year median enterprise | Sales-provisioned PoC / evaluation free trial upon request (no self-serve free tier) | ~$1B valuation (~$70M–$100M ARR) |
+| **[Tray.ai (formerly Tray.io)](https://tray.ai)** | Composable AI and universal iPaaS automation platform empowering enterprise teams to build complex multi-step API integrations, AI agent workflows, and embedded customer connectors. | $50–$500/month (entry builder/pro tiers) + task usage | Free-to-start option with $100 starter credits (no strict time limit for verified accounts) + sales-led trial | $600M+ valuation (~$70M–$75M+ ARR) |
+| **[Celigo](https://celigo.com)** | iPaaS platform renowned for pre-built ERP, e-commerce, and CRM integration templates (NetSuite, Shopify, Salesforce, SAP) with visual flow builders and automated error management. | ~$500–$600/month ($6,000–$7,200+/year Standard Edition) | 30-day free trial (unlimited endpoints/flows), then free-forever plan limited to 2 endpoints and 1 active production flow | ~$250M–$500M+ valuation (~$92M–$100M+ ARR) |
 
 
 
